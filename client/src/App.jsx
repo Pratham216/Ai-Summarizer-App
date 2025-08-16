@@ -56,7 +56,7 @@ export default function App() {
         setSummary('');
 
         try {
-            const response = await fetch('http://localhost:3001/api/summarize', {
+            const response = await fetch('https://ai-summarizer-app-kvop.onrender.com/api/summarize', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -91,7 +91,7 @@ export default function App() {
         setShareStatus({ message: 'Sharing...', type: 'loading' });
 
         try {
-            const response = await fetch('http://localhost:3001/api/share', {
+            const response = await fetch('https://ai-summarizer-app-kvop.onrender.com/api/share', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
